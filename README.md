@@ -121,8 +121,8 @@ Exposed read-only tools:
 
 - Online proxy & network tools: <https://www.anbolink.com/tools/proxy-check-cli>
 - Full AnBo tool suite: <https://www.anbolink.com/tools>
-- Source repository: <https://github.com/anbolink/proxy-check-py>
-- Issue tracker: <https://github.com/anbolink/proxy-check-py/issues>
+- Source repository: <https://github.com/anbolink/anbo-proxy-check>
+- Issue tracker: <https://github.com/anbolink/anbo-proxy-check/issues>
 
 ## License
 

@@ -46,9 +46,9 @@ dependencies = []
 [project.urls]
 Homepage = "https://www.anbolink.com/tools/proxy-check-cli"
 "Online Tools" = "https://www.anbolink.com/tools"
-Repository = "https://github.com/anbolink/proxy-check-py"
-Issues = "https://github.com/anbolink/proxy-check-py/issues"
-Documentation = "https://github.com/anbolink/proxy-check-py#readme"
+Repository = "https://github.com/anbolink/anbo-proxy-check"
+Issues = "https://github.com/anbolink/anbo-proxy-check/issues"
+Documentation = "https://github.com/anbolink/anbo-proxy-check#readme"
 
 [project.scripts]
 anbo-proxy-check = "proxy_check_cli.cli:main"

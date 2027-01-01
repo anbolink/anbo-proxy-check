@@ -75,8 +75,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ github.ref_name }}
         run: |
-          if gh release view "$TAG" >/dev/null 2>&1; then
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
             echo "Release $TAG already exists, skipping creation."
           else
-            gh release create "$TAG" dist/* --generate-notes --title "$TAG"
+            gh release create "$TAG" dist/* --repo "$GITHUB_REPOSITORY" --generate-notes --title "$TAG"
           fi

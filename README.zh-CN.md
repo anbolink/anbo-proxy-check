@@ -110,8 +110,8 @@ asyncio.run(main())
 
 - 在线代理与网络检测工具：<https://www.anbolink.com/tools/proxy-check-cli>
 - AnBo 在线工具集合：<https://www.anbolink.com/tools>
-- 开源仓库：<https://github.com/anbolink/proxy-check-py>
-- 问题反馈：<https://github.com/anbolink/proxy-check-py/issues>
+- 开源仓库：<https://github.com/anbolink/anbo-proxy-check>
+- 问题反馈：<https://github.com/anbolink/anbo-proxy-check/issues>
 
 ## 开源协议
 
