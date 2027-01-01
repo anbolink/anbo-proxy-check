@@ -1,0 +1,58 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "proxy-check-cli"
+version = "0.1.0"
+description = "Zero-dependency async Python SDK, CLI & MCP server for SOCKS5/HTTP proxy verification, residential/native IP grading, and AI platform reachability checks."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "AnBo Network Tools", email = "noreply@anbolink.com" }]
+keywords = [
+    "proxy",
+    "socks5",
+    "socks4",
+    "http-proxy",
+    "proxy-checker",
+    "residential-ip",
+    "ip-intelligence",
+    "ai-unlock",
+    "mcp",
+    "mcp-server",
+    "asyncio",
+    "cli",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Internet :: Proxy Servers",
+    "Topic :: System :: Networking :: Monitoring",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://www.anbolink.com/tools/proxy-check-cli"
+"Online Tools" = "https://www.anbolink.com/tools"
+Repository = "https://github.com/anbolink/proxy-check-py"
+Issues = "https://github.com/anbolink/proxy-check-py/issues"
+Documentation = "https://github.com/anbolink/proxy-check-py#readme"
+
+[project.scripts]
+proxy-check = "proxy_check_cli.cli:main"
+proxy-check-cli = "proxy_check_cli.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/proxy_check_cli"]

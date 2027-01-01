@@ -1,0 +1,110 @@
+"""Zero-dependency async Python SDK, CLI & MCP server for proxy verification."""
+
+from .ai_check import (
+    AI_SERVICES,
+    AI_SERVICE_ALIASES,
+    DEFAULT_AI_SERVICES,
+    check_ai_access,
+    check_ai_service,
+    evaluate_ai_response,
+    parse_ai_services_arg,
+)
+from .filter import (
+    compute_latency_stats,
+    filter_check_results,
+    format_export,
+    has_active_filters,
+    matches_filters,
+    sort_check_results,
+)
+from .ip_intel import (
+    DEFAULT_ENDPOINT,
+    SUPPORTED_PROVIDERS,
+    analyze_rdns,
+    check_ip,
+    classify_ip_profile,
+    compute_ip_grade,
+    extract_ip_intel,
+    lookup_rdns,
+    lookup_rir_country,
+    mask_ip_address,
+    resolve_provider_endpoints,
+)
+from .mcp import MCP_TOOLS, create_mcp_handler, run_mcp_server, start_mcp_server
+from .parser import (
+    ProxySpec,
+    format_proxy_export,
+    format_proxy_url,
+    load_ip_file,
+    load_proxy_file,
+    mask_proxy,
+    parse_ip_list_text,
+    parse_proxy_spec,
+    parse_proxy_text,
+)
+from .probe import audit_proxies, check_direct, check_proxy, parse_target
+from .protocols import (
+    connect_http_proxy,
+    connect_https_proxy,
+    connect_socks4,
+    connect_socks5,
+    connect_via_proxy,
+)
+from .report import render_html_report
+from .scanner import COMMON_LOCAL_PORTS, probe_local_port, scan_local_proxies
+
+__version__ = "0.1.0"
+
+__all__ = [
+    "__version__",
+    "AI_SERVICES",
+    "AI_SERVICE_ALIASES",
+    "COMMON_LOCAL_PORTS",
+    "DEFAULT_AI_SERVICES",
+    "DEFAULT_ENDPOINT",
+    "MCP_TOOLS",
+    "ProxySpec",
+    "SUPPORTED_PROVIDERS",
+    "analyze_rdns",
+    "audit_proxies",
+    "check_ai_access",
+    "check_ai_service",
+    "check_direct",
+    "check_ip",
+    "check_proxy",
+    "classify_ip_profile",
+    "compute_ip_grade",
+    "compute_latency_stats",
+    "connect_http_proxy",
+    "connect_https_proxy",
+    "connect_socks4",
+    "connect_socks5",
+    "connect_via_proxy",
+    "create_mcp_handler",
+    "evaluate_ai_response",
+    "extract_ip_intel",
+    "filter_check_results",
+    "format_export",
+    "format_proxy_export",
+    "format_proxy_url",
+    "has_active_filters",
+    "load_ip_file",
+    "load_proxy_file",
+    "lookup_rdns",
+    "lookup_rir_country",
+    "mask_ip_address",
+    "mask_proxy",
+    "matches_filters",
+    "parse_ai_services_arg",
+    "parse_ip_list_text",
+    "parse_proxy_spec",
+    "parse_proxy_text",
+    "parse_target",
+    "probe_local_port",
+    "render_html_report",
+    "resolve_provider_endpoints",
+    "run_mcp_server",
+    "scan_local_proxies",
+    "sort_check_results",
+    "start_mcp_server",
+]
