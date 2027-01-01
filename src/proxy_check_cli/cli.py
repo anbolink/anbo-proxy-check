@@ -34,7 +34,7 @@ from .probe import audit_proxies, check_direct
 from .report import render_html_report
 from .scanner import scan_local_proxies
 
-__version__ = "0.1.1"
+__version__ = "0.1.2"
 
 
 def _use_color(no_color: bool, stream: Any) -> bool:

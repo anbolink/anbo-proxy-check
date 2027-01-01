@@ -90,6 +90,30 @@ class TestIpIntelAndFilter(unittest.TestCase):
         self.assertFalse(dc_profile["is_native"])
         self.assertIn(compute_ip_grade(dc_profile), ("D", "F"))
 
+        clean_dc_profile = classify_ip_profile(
+            {
+                "country": "AU",
+                "isp": "Cloudflare, Inc.",
+                "org": "Cloudflare, Inc.",
+                "asn": "AS13335",
+                "risk_flags": {"is_hosting": True, "is_proxy": False, "provider_score": 0},
+            },
+            rir_country="AU",
+        )
+        self.assertEqual(clean_dc_profile["ip_category"], "datacenter")
+        self.assertEqual(compute_ip_grade(clean_dc_profile, ai={"passed": 6, "total": 6}), "B")
+
+        clean_vpn_profile = classify_ip_profile(
+            {
+                "country": "US",
+                "isp": "Example ISP",
+                "risk_flags": {"is_hosting": False, "is_proxy": True, "provider_score": 0},
+            },
+            rir_country="US",
+        )
+        self.assertEqual(clean_vpn_profile["ip_category"], "vpn_proxy")
+        self.assertIn(compute_ip_grade(clean_vpn_profile), ("C", "D", "F"))
+
         self.assertEqual(mask_ip_address("73.15.1.10"), "73.15.*.*")
         self.assertTrue(mask_ip_address("2001:db8::1").startswith("2001:0db8:"))
 

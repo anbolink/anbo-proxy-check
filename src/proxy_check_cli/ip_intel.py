@@ -390,11 +390,15 @@ async def lookup_rir_country(
         located = data.get("located_resources") if isinstance(data, dict) else None
         if isinstance(located, list) and located:
             first = located[0]
-            locations = first.get("locations") if isinstance(first, dict) else None
-            if isinstance(locations, list) and locations:
-                country = locations[0].get("country") if isinstance(locations[0], dict) else None
-                if isinstance(country, str) and country.strip():
-                    return country.strip().upper()
+            if isinstance(first, dict):
+                location = first.get("location")
+                if isinstance(location, str) and location.strip():
+                    return location.strip().upper()
+                locations = first.get("locations")
+                if isinstance(locations, list) and locations:
+                    country = locations[0].get("country") if isinstance(locations[0], dict) else None
+                    if isinstance(country, str) and country.strip():
+                        return country.strip().upper()
         return None
     except (OSError, ValueError, TimeoutError, ConnectionError, Exception):
         return None
@@ -541,6 +545,10 @@ def compute_ip_grade(profile: dict[str, Any], ai: dict[str, Any] | None = None) 
         elif ratio < 0.5:
             points -= 15
 
+    if category == "datacenter" or risk.get("is_hosting"):
+        points = min(points, 84)
+    if category == "vpn_proxy" or risk.get("is_proxy") or risk.get("is_vpn"):
+        points = min(points, 69)
     if risk.get("is_tor") or risk.get("is_abuser"):
         points = min(points, 35)
 

@@ -53,7 +53,7 @@ from .protocols import (
 from .report import render_html_report
 from .scanner import COMMON_LOCAL_PORTS, probe_local_port, scan_local_proxies
 
-__version__ = "0.1.1"
+__version__ = "0.1.2"
 
 __all__ = [
     "__version__",

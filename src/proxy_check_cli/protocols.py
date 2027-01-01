@@ -289,7 +289,7 @@ async def _negotiate_http_connect(
         f"CONNECT {authority} HTTP/1.1",
         f"Host: {authority}",
         "Proxy-Connection: keep-alive",
-        "User-Agent: proxy-check-cli/0.1.1",
+        "User-Agent: proxy-check-cli/0.1.2",
     ]
     if spec.username is not None or spec.password is not None:
         creds = f"{spec.username or ''}:{spec.password or ''}".encode("utf-8")

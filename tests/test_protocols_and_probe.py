@@ -127,7 +127,7 @@ class TestProtocolsAndProbe(unittest.IsolatedAsyncioTestCase):
                 self._write_http(writer, 200, "application/json", body)
             elif path == "/rir-us" or path.startswith("/rir?"):
                 body = json.dumps(
-                    {"data": {"located_resources": [{"locations": [{"country": "US"}]}]}}
+                    {"data": {"located_resources": [{"resource": "73.0.0.0/8", "location": "US"}]}}
                 )
                 self._write_http(writer, 200, "application/json", body)
             elif path == "/ai/openai":

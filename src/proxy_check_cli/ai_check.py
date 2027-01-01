@@ -281,7 +281,7 @@ async def check_ai_service(
             writer,
             resolved_url,
             timeout_ms=remaining_ms,
-            headers={"User-Agent": "Mozilla/5.0 (compatible; proxy-check-cli/0.1.1)"},
+            headers={"User-Agent": "Mozilla/5.0 (compatible; proxy-check-cli/0.1.2)"},
             ssl_context=ssl_context,
         )
         verdict = evaluate_ai_response(service, resp.status_code, resp.headers, resp.body)
