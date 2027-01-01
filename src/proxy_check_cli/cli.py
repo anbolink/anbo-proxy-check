@@ -143,7 +143,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--jsonl", action="store_true", help="Output newline-delimited JSONL.")
     parser.add_argument("--no-color", action="store_true", help="Disable ANSI color output.")
     parser.add_argument("--mcp", action="store_true", help="Start stdio MCP server.")
-    parser.add_argument("-v", "--version", action="version", version=f"proxy-check-cli {__version__}")
+    parser.add_argument("-v", "--version", action="version", version=f"anbo-proxy-check {__version__}")
     return parser
 
 

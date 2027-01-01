@@ -1,9 +1,9 @@
-# proxy-check-cli（Python 零依赖版）
+# anbo-proxy-check（Python 零依赖版）
 
 零第三方依赖的异步 Python SDK、命令行工具（CLI）与 stdio MCP Server。支持 SOCKS5/SOCKS4/HTTP/HTTPS 代理握手检测、住宅/宽带 IP 纯净度评级、RIR 原生归属核验与 19 个主流 AI 平台连通性探测。
 
-[![PyPI version](https://img.shields.io/pypi/v/proxy-check-cli.svg)](https://pypi.org/project/proxy-check-cli/)
-[![Python versions](https://img.shields.io/pypi/pyversions/proxy-check-cli.svg)](https://pypi.org/project/proxy-check-cli/)
+[![PyPI version](https://img.shields.io/pypi/v/anbo-proxy-check.svg)](https://pypi.org/project/anbo-proxy-check/)
+[![Python versions](https://img.shields.io/pypi/pyversions/anbo-proxy-check.svg)](https://pypi.org/project/anbo-proxy-check/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen.svg)](pyproject.toml)
 
@@ -24,13 +24,13 @@
 
 ```bash
 # 免安装直接运行（推荐 uv）
-uvx proxy-check-cli --help
+uvx anbo-proxy-check --help
 
 # 通过 pip 安装
-pip install proxy-check-cli
+pip install anbo-proxy-check
 ```
 
-安装后同时提供 `proxy-check` 与 `proxy-check-cli` 两个命令。
+安装后同时提供 `anbo-proxy-check`、`proxy-check` 与 `proxy-check-cli` 三个命令；Python 导入包名为 `proxy_check_cli`。
 
 ## CLI 快速开始
 
@@ -96,9 +96,9 @@ asyncio.run(main())
 ```json
 {
   "mcpServers": {
-    "proxy-check-cli": {
+    "anbo-proxy-check": {
       "command": "uvx",
-      "args": ["proxy-check-cli", "mcp"]
+      "args": ["anbo-proxy-check", "mcp"]
     }
   }
 }

@@ -42,7 +42,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: pypi
-      url: https://pypi.org/project/proxy-check-cli/
+      url: https://pypi.org/project/anbo-proxy-check/
     permissions:
       id-token: write
 

@@ -3,7 +3,7 @@ requires = ["hatchling>=1.25.0"]
 build-backend = "hatchling.build"
 
 [project]
-name = "proxy-check-cli"
+name = "anbo-proxy-check"
 version = "0.1.0"
 description = "Zero-dependency async Python SDK, CLI & MCP server for SOCKS5/HTTP proxy verification, residential/native IP grading, and AI platform reachability checks."
 readme = "README.md"
@@ -51,6 +51,7 @@ Issues = "https://github.com/anbolink/proxy-check-py/issues"
 Documentation = "https://github.com/anbolink/proxy-check-py#readme"
 
 [project.scripts]
+anbo-proxy-check = "proxy_check_cli.cli:main"
 proxy-check = "proxy_check_cli.cli:main"
 proxy-check-cli = "proxy_check_cli.cli:main"
 

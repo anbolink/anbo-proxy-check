@@ -330,7 +330,7 @@ def create_mcp_handler(
                         "protocolVersion": _negotiate_protocol_version(msg.get("params")),
                         "capabilities": {"tools": {}},
                         "serverInfo": {
-                            "name": "proxy-check-cli",
+                            "name": "anbo-proxy-check",
                             "version": SERVER_VERSION,
                         },
                         "instructions": (

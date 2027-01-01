@@ -1,9 +1,9 @@
-# proxy-check-cli (Python)
+# anbo-proxy-check (Python)
 
 Zero-dependency async Python SDK, CLI, and stdio MCP server for SOCKS5/SOCKS4/HTTP/HTTPS proxy verification, residential/home-broadband IP grading, native RIR origin checks, and AI platform reachability testing.
 
-[![PyPI version](https://img.shields.io/pypi/v/proxy-check-cli.svg)](https://pypi.org/project/proxy-check-cli/)
-[![Python versions](https://img.shields.io/pypi/pyversions/proxy-check-cli.svg)](https://pypi.org/project/proxy-check-cli/)
+[![PyPI version](https://img.shields.io/pypi/v/anbo-proxy-check.svg)](https://pypi.org/project/anbo-proxy-check/)
+[![Python versions](https://img.shields.io/pypi/pyversions/anbo-proxy-check.svg)](https://pypi.org/project/anbo-proxy-check/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen.svg)](pyproject.toml)
 
@@ -24,13 +24,13 @@ English | [简体中文](README.zh-CN.md) | [Online Browser Tools](https://www.a
 
 ```bash
 # Run without installing globally (uv)
-uvx proxy-check-cli --help
+uvx anbo-proxy-check --help
 
 # Install from PyPI
-pip install proxy-check-cli
+pip install anbo-proxy-check
 ```
 
-Both `proxy-check` and `proxy-check-cli` commands are installed.
+`anbo-proxy-check`, `proxy-check`, and `proxy-check-cli` commands are all installed. Python imports use `from proxy_check_cli import ...`.
 
 ## CLI Quickstart
 
@@ -101,9 +101,9 @@ Add to Claude Desktop, Cursor, or any MCP-compatible client:
 ```json
 {
   "mcpServers": {
-    "proxy-check-cli": {
+    "anbo-proxy-check": {
       "command": "uvx",
-      "args": ["proxy-check-cli", "mcp"]
+      "args": ["anbo-proxy-check", "mcp"]
     }
   }
 }

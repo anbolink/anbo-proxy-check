@@ -48,5 +48,6 @@ jobs:
       - name: Smoke test installed wheel
         run: |
           python -m pip install dist/*.whl
+          anbo-proxy-check --version
           proxy-check --version
           proxy-check-cli --help
