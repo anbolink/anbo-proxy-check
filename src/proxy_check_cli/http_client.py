@@ -271,7 +271,7 @@ async def request_through_stream(
 
         req_headers: dict[str, str] = {
             "Host": host_header,
-            "User-Agent": "proxy-check-cli/0.1.0",
+            "User-Agent": "proxy-check-cli/0.1.1",
             "Accept": "*/*",
             "Accept-Encoding": "gzip, deflate",
             "Connection": "close",
